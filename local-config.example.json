@@ -1,0 +1,15 @@
+{
+  "root": "~/work",
+  "metadataPrefix": "session-cockpit",
+  "stateDir": "~/.paseo/session-cockpit",
+  "settingsLink": false,
+  "settingsLinkLog": "~/.paseo/session-cockpit/settings-links.log",
+  "claudeBin": "~/.local/bin/claude",
+  "paseoBin": "~/.local/bin/paseo",
+  "mac": {
+    "serverId": "the-host-id-of-your-second-computer",
+    "home": "/absolute/path/of/the/home-folder/on/that/computer",
+    "helperUrl": "http://127.0.0.1:6792",
+    "helperHeader": "X-Session-Cockpit"
+  }
+}

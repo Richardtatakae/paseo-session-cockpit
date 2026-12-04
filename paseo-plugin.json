@@ -1,0 +1,8 @@
+{
+  "id": "session-cockpit",
+  "name": "Session Cockpit",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.18.0 <1.0.0"
+  }
+}
